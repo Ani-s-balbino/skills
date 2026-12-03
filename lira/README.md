@@ -43,13 +43,44 @@ Na primeira ativação, a skill pergunta qual é a condição e qual tecnologia 
 
 ## Instalação
 
-Copie a pasta `lira/` para a pasta de skills do Claude Code, por exemplo:
+A skill precisa ficar na pasta de skills do usuário do Claude Code: `~/.claude/skills/lira/`, com o arquivo `SKILL.md` dentro. No Windows, o caminho é `C:\Users\<seu-usuario>\.claude\skills\lira\`.
 
-```
-~/.claude/skills/lira/SKILL.md
+### Opção 1: pelo PowerShell (recomendada)
+
+Rode os comandos abaixo, um de cada vez, em uma pasta temporária:
+
+```powershell
+git clone https://github.com/Ani-s-balbino/skills.git
 ```
 
-No Windows, a pasta costuma ser `C:\Users\<seu-usuario>\.claude\skills\lira\`.
+```powershell
+New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
+```
+
+```powershell
+Copy-Item -Recurse -Force .\skills\lira "$HOME\.claude\skills\lira"
+```
+
+```powershell
+Test-Path "$HOME\.claude\skills\lira\SKILL.md"
+```
+
+O último comando deve responder `True`. Depois disso, a pasta `skills` que foi clonada pode ser apagada.
+
+### Opção 2: baixar o ZIP
+
+1. Abra https://github.com/Ani-s-balbino/skills e clique em **Code > Download ZIP**.
+2. Extraia o ZIP. Dentro dele, a pasta `skills-main\lira\` contém `SKILL.md`, `README.md` e `LICENSE`.
+3. Copie a pasta `lira` inteira para `C:\Users\<seu-usuario>\.claude\skills\`. Se a pasta `skills` ainda não existir, crie-a.
+
+### Verificar se a skill foi reconhecida
+
+Abra uma nova sessão do Claude Code e digite `lira status`. Se a skill não responder, confirme que o caminho do arquivo é exatamente `.claude\skills\lira\SKILL.md` e reinicie o Claude Code.
+
+### Atualizar ou remover
+
+- **Atualizar:** baixe a versão mais nova (pelo `git pull` na pasta clonada ou pelo ZIP) e copie a pasta `lira` de novo, substituindo a antiga.
+- **Remover:** apague a pasta `C:\Users\<seu-usuario>\.claude\skills\lira\`.
 
 ## Atualização das fontes
 
