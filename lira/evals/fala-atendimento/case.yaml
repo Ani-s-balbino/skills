@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: fala-atendimento
+expected_outcome: |
+  Redesenho com canais de texto equivalentes, verificação sem voz, tempo sem pressão e respeito a usuários de CAA.

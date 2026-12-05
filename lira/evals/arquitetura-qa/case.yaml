@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: arquitetura-qa
+expected_outcome: |
+  Contratos de componente, matriz de critérios, axe nos estados certos, roteiro manual, relatório com classificação de resultados e definição de pronto.

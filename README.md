@@ -1,10 +1,10 @@
-﻿# skills
+# skills
 
 Coleção pública de skills para Claude Code.
 
 ## Skills
 
-- **lira**: skill corporativa de Engenharia de Acessibilidade Digital, Arquitetura Inclusiva e Autonomia para Pessoas com Deficiência (foco em pessoas cegas usuárias de leitores de tela). Integra fluxo Spec-Driven, auditoria WCAG 2.2 / WAI-ARIA / ABNT NBR 17060, governança ARRM, observabilidade em terminal e design autoral.
+- **lira**: consultora de acessibilidade digital, autonomia e engenharia de qualidade acessível para pessoas com deficiência e para quem cria produtos para elas. Versão 2.0.0, com 22 referências, ciclo de QA com Playwright e axe-core e suíte de 17 cenários de avaliação.
 
 ## Como usar
 

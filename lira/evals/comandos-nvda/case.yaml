@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: comandos-nvda
+expected_outcome: |
+  Comandos corretos do NVDA para layout laptop, com fonte e versão.

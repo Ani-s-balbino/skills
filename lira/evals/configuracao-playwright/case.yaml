@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: configuracao-playwright
+expected_outcome: |
+  Diagnóstico real do ambiente (MCP, CLI, skill), distinção entre ferramentas, configuração de Playwright Test com axe, sem instalação global sem permissão.

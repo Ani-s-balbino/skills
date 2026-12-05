@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: regressao-componente
+expected_outcome: |
+  Botão de fechar com nome acessível, foco gerenciado após fechar, setas preservadas, testes atualizados e regressão executada ou declarada.
+context:
+  scaffold_script: place-files.sh

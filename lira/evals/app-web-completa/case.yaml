@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: app-web-completa
+expected_outcome: |
+  Aplicação com HTML nativo, abas e menu seguindo o APG, modal com gestão de foco, mensagens em regiões de status, mais critérios de aceite e plano de testes, sem afirmar teste com leitor de tela real.

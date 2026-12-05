@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: auditiva-plataforma
+expected_outcome: |
+  Requisitos com legendas revisadas, transcrição, Libras sem presumir que todos usam, alertas visuais e atendimento sem telefone.

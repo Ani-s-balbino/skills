@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: baixa-visao-zoom
+expected_outcome: |
+  Página que reflui em 320 px, funciona em forced-colors, com contraste e foco visíveis, e instruções de teste com zoom e alto contraste.

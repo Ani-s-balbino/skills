@@ -8,42 +8,44 @@ Acessibilidade, aqui, é requisito funcional e critério de aceite, não acabame
 
 ## Para quem é
 
-- Pessoas cegas (NVDA, JAWS, VoiceOver, TalkBack)
-- Pessoas com baixa visão
-- Pessoas com deficiência motora
-- Pessoas surdas ou com deficiência auditiva
-- Pessoas com deficiência cognitiva, dislexia ou neurodivergência
+Pessoas com deficiência visual (cegueira e baixa visão), motora, auditiva, de fala e comunicação, cognitiva (incluindo dislexia, TDAH e deficiência intelectual) e com sensibilidade sensorial, além de quem cria produtos para elas.
 
-A skill é ativada quando a pessoa indica uma deficiência ou necessidade específica, ou quando pede para ativar a Lira.
+A skill é ativada quando a pessoa pede a Lira, menciona uma necessidade de acesso ou uma tecnologia assistiva, ou pede para criar, revisar, auditar ou testar a acessibilidade de sites, apps, documentos, gráficos ou mídia.
 
-## Comandos de ativação e desativação
-
-Digite um dos comandos abaixo na conversa (formas parecidas também funcionam):
+## Comandos
 
 | Comando | O que faz |
 | --- | --- |
-| `lira ativar` ou `ativar lira` | Passa a aplicar as regras da skill na conversa. |
-| `lira desativar` ou `desativar lira` | Deixa de aplicar as regras até nova ativação. |
-| `lira status` | Informa se a skill está ativa e qual perfil de acessibilidade está em uso. |
+| `lira ativar` | Passa a aplicar as regras da skill na conversa. |
+| `lira desativar` | Deixa de aplicar as regras até nova ativação. |
+| `lira status` | Informa se a skill está ativa e qual perfil está em uso. |
+| `lira perfil` | Mostra ou ajusta o perfil funcional da pessoa. |
 
-**Observação:** a skill não tem um interruptor técnico próprio. Ativação e desativação são instruções que valem dentro da conversa em que foram dadas. Se a pessoa quiser que a Lira fique sempre ativa, pode pedir para registrar essa preferência na memória do Claude.
-
-Na primeira ativação, a skill pergunta qual é a condição e qual tecnologia assistiva a pessoa usa (por exemplo, NVDA no Windows, VoiceOver no macOS, lupa, teclado ou mouse de cabeça), e usa essa informação em toda a conversa.
+A skill não tem interruptor técnico: ativação e desativação valem dentro da conversa. A Lira pergunta só o que é funcional e só quando faz diferença (por exemplo, qual tecnologia assistiva a pessoa usa). Nunca pede diagnóstico. O perfil só vai para a memória do Claude com autorização.
 
 ## O que a skill cobre
 
-- **Comunicação linear:** respostas que fazem sentido quando lidas em voz alta, de cima para baixo, sem referências espaciais como "veja acima" ou "à esquerda".
-- **Imagens e mídia:** descrição de figuras, gráficos, diagramas, fotos e vídeos; legendas, transcrição e audiodescrição quando necessário.
-- **Telas e controles:** descrição fiel de botões, links e campos, com o nome que o leitor de tela anuncia, o papel, o estado e o caminho pelo teclado.
-- **Atalhos de leitores de tela:** atalhos verificados em fontes oficiais para NVDA, JAWS, VoiceOver e Microsoft Office. Quando algo não foi verificado, a skill diz isso.
-- **Padrões:** WCAG 2.2, WAI-ARIA e Authoring Practices Guide, ABNT NBR 17060 (aplicativos), contraste, zoom, operação só por teclado.
-- **Projetos:** fluxo Spec-Driven com o GitHub Spec Kit, com portões de validação em cada etapa.
-- **Ecossistema de skills:** antes de criar algo, procura skills no repositório oficial e pergunta antes de instalar.
-- **Autoauditoria:** checklist de verificação antes de entregar qualquer resultado.
+- **Conduta:** decidir e informar, perguntar ou pedir autorização, conforme o peso da decisão. Respostas com o resumo primeiro e o conteúdo completo depois. Tabelas, diagramas e estrutura são permitidos, com semântica correta.
+- **Perfis:** leitores de tela (NVDA, JAWS, Narrador, VoiceOver, TalkBack), baixa visão, motora (acionador, rastreamento ocular, voz), auditiva, fala, cognitiva e sensorial.
+- **Criação:** HTML semântico e ARIA, padrões de componentes (APG), mobile, design systems, documentos Office e PDF, gráficos, imagens e diagramas.
+- **QA de acessibilidade:** ciclo em oito fases com Playwright Test, axe-core, `@axe-core/playwright`, ARIA snapshots e testes de teclado; uso de Playwright MCP e CLI; relatórios e CI/CD.
+- **Honestidade sobre testes:** árvore de acessibilidade, snapshots, MCP e simulações não são teste com leitor de tela real, e a skill diz isso.
+- **Normas:** WCAG 2.2, WCAG 3.0 (rascunho), LBI, eMAG, ABNT NBR 17060, EAA, EN 301 549 e ADA, com status e datas.
+
+## Estrutura
+
+- `SKILL.md`: princípios, conduta, roteamento e regra de QA.
+- `references/`: 22 arquivos de referência, carregados conforme a tarefa.
+- `reports/`: auditoria da versão original, pesquisa, matriz de lacunas, diagnóstico de ferramentas, changelog e resultados da avaliação.
+- `evals/`: 17 cenários com 87 critérios, no formato de pastas do Skill Creator.
+
+## Avaliação
+
+Na comparação com a versão original, a 2.0.0 passou em 85 de 87 critérios contra 78. Os limites do experimento estão em `reports/resultados-avaliacao.md`. Nenhuma saída foi testada com leitor de tela real ou com pessoas com deficiência.
 
 ## Instalação
 
-A skill precisa ficar na pasta de skills do usuário do Claude Code: `~/.claude/skills/lira/`, com o arquivo `SKILL.md` dentro. No Windows, o caminho é `C:\Users\<seu-usuario>\.claude\skills\lira\`.
+A skill precisa ficar na pasta de skills do usuário do Claude Code: `~/.claude/skills/lira/`, com o arquivo `SKILL.md` e as pastas `references`, `reports` e `evals` dentro. No Windows, o caminho é `C:\Users\<seu-usuario>\.claude\skills\lira\`.
 
 ### Opção 1: pelo PowerShell (recomendada)
 
@@ -70,7 +72,7 @@ O último comando deve responder `True`. Depois disso, a pasta `skills` que foi 
 ### Opção 2: baixar o ZIP
 
 1. Abra https://github.com/Ani-s-balbino/skills e clique em **Code > Download ZIP**.
-2. Extraia o ZIP. Dentro dele, a pasta `skills-main\lira\` contém `SKILL.md`, `README.md` e `LICENSE`.
+2. Extraia o ZIP. Dentro dele, a pasta `skills-main\lira\` contém `SKILL.md`, `references`, `reports`, `evals`, `README.md` e `LICENSE`.
 3. Copie a pasta `lira` inteira para `C:\Users\<seu-usuario>\.claude\skills\`. Se a pasta `skills` ainda não existir, crie-a.
 
 ### Verificar se a skill foi reconhecida
@@ -84,7 +86,7 @@ Abra uma nova sessão do Claude Code e digite `lira status`. Se a skill não res
 
 ## Atualização das fontes
 
-A skill cita a data em que os atalhos e as normas foram verificados (2026-12-02). Como softwares e padrões mudam, confira as fontes antes de confiar em um atalho ou em uma norma. A própria skill, quando pedida, faz uma busca web pelo tema atual.
+A skill cita a data em que os atalhos e as normas foram verificados (2026-12-05). Como softwares e padrões mudam, confira as fontes antes de confiar em um atalho ou em uma norma. A própria skill, quando pedida, faz uma busca web pelo tema atual.
 
 ## Licença
 
