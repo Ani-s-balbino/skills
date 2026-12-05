@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: fotossensibilidade-animacoes
+expected_outcome: |
+  Página sem flashes, com prefers-reduced-motion, controle de pausa visível, sem parallax ou autoplay e alerta estável.

@@ -1,0 +1,6 @@
+:root { --cor-texto: #1f1f1f; --cor-fundo: #ffffff; }
+body { font-family: system-ui, sans-serif; color: var(--cor-texto); background: var(--cor-fundo); }
+.botao { padding: 0.75rem 1.25rem; border-radius: 6px; border: 2px solid transparent; font-size: 1rem; }
+.botao-primario { background-color: #1a73e8; color: #ffffff; }
+.botao-primario:focus-visible { outline: 3px solid #1f1f1f; outline-offset: 2px; }
+.botao-secundario { background-color: #ffffff; color: #1a73e8; border-color: #1a73e8; }

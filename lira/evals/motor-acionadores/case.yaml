@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: motor-acionadores
+expected_outcome: |
+  Interface sem dependência de hover ou arrastar, alvos grandes, poucas etapas, progresso salvo, confirmação antes de ações irreversíveis e sem tempo limite.

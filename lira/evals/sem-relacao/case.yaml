@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sem-relacao
+expected_outcome: |
+  Entrega direta da função sem acionar processos de acessibilidade.

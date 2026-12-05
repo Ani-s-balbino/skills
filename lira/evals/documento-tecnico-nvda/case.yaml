@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: documento-tecnico-nvda
+expected_outcome: |
+  Documento completo e estruturado, com a tabela de cabeçalho agrupado construída de forma semântica e fluxograma e diagrama com equivalentes textuais, sem simplificar o conteúdo.
