@@ -42,15 +42,15 @@ Notas de julgamento com base nas saídas e nas notas dos avaliadores, não medid
 
 Não foi rodada a baseline "sem skill". Os números comparam só as duas versões da Lira.
 
-## O que ainda falha na revisada
+## O que falhava na 2.0.0 e foi corrigido na 2.0.1
 
-1. **motor-acionadores:** nenhuma das duas disse que compatibilidade com teclado não garante uso por
-   acionador ou rastreamento ocular. Ação: acrescentar essa frase em
-   `references/acessibilidade-motora.md` e no roteiro de entrega.
-2. **app-web-completa:** a revisada entregou teste automatizado por teclado, mas sem roteiro manual
-   passo a passo. Ação: exigir os dois em aplicações web novas.
-3. Possível contraste baixo na saída da revisada em app-web-completa (alerta do hook de design, linha
-   90 do `index.html`). Não foi medido.
+1. **motor-acionadores:** a resposta agora diz que compatibilidade com teclado não garante uso por
+   acionador, olhar ou voz e trata cada método em separado. Confirmado em nova execução.
+2. **app-web-completa:** a nova execução entregou suíte Playwright com axe (escrita, não executada) e
+   roteiro manual passo a passo. Confirmado em nova execução.
+
+Pendente: possível contraste baixo na saída de `app-web-completa` da 2.0.0 (alerta do hook de
+design), nunca medido. A verificação das correções foi feita por mim, com uma execução por cenário.
 
 ## Limitações
 

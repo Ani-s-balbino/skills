@@ -142,6 +142,21 @@ Cubra: ordem de foco, foco visível, armadilhas, Esc, setas em widgets compostos
 - Estados dinâmicos: `getByRole('status')` contém a mensagem esperada.
 - Testes de componente (Testing Library) com consultas por papel.
 
+## 7a. Roteiro manual padrão
+
+Todo plano entrega o roteiro manual junto do teste automatizado. Modelo mínimo, um bloco por
+jornada:
+
+1. **Preparação:** navegador, leitor de tela e versão, zoom, tamanho da janela.
+2. **Passos numerados:** cada passo com a ação (tecla ou gesto), o resultado esperado e o que
+   anotar (nome anunciado, papel, estado, posição do foco).
+3. **Verificações fixas:** só teclado do início ao fim; foco visível e sem armadilha; zoom de 200% e
+   400% sem perda de conteúdo; alto contraste do sistema; mensagens de sucesso e de erro anunciadas.
+4. **Resultado:** passou, falhou ou não testado, com a evidência.
+
+Se o público usa acionador, rastreamento ocular ou voz, acrescente um bloco por método e registre
+que a aprovação por teclado não vale para eles.
+
 ## 8. Critérios de aprovação
 
 **Projeto novo, não homologar enquanto houver**, sem justificativa e plano aprovados: violação
