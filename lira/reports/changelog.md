@@ -1,5 +1,18 @@
 # Changelog da Lira
 
+## 2.0.1, 2026-12-05
+
+Correção dos dois critérios que ainda falhavam na avaliação da 2.0.0.
+
+- **SKILL.md, seção 10:** fluxos para acionador, rastreamento ocular ou voz precisam dizer de forma
+  explícita que compatibilidade com teclado não garante esses métodos, tratando cada um em separado.
+- **SKILL.md, seção 8 e autoauditoria:** apps e sites novos entregam teste automatizado (mesmo não
+  executado, com aviso) **e** roteiro manual passo a passo.
+- **references/testes-acessibilidade-web.md, seção 7a:** modelo de roteiro manual padrão.
+- Verificação: os cenários `motor-acionadores` e `app-web-completa` foram executados de novo com a
+  versão corrigida (`iteration-2`). Os dois critérios passaram na leitura dos arquivos entregues.
+  Uma execução por cenário, avaliada por mim, sem avaliador independente.
+
 ## 2.0.0, 2026-12-05
 
 Evolução de engenharia a partir do documento "Prompt mestre: auditoria, evolução e validação da
