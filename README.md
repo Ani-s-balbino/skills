@@ -32,7 +32,7 @@ Depois, reinicie o Claude Code.
 
 ## Outras skills da mesma autora
 
-- [aprender-com-video](https://github.com/ani-s-balbino/aprender-com-video): transcrição, audiodescrição e guias de estudo de vídeos, com processamento local.
+- [Videlê](https://github.com/Ani-s-balbino/videle) (vídeo + ler): transcrição, audiodescrição, guia de estudo e linha do tempo de vídeos, com processamento local sempre que possível.
 - [careerflow](https://github.com/ani-s-balbino/careerflow): análise de currículos, ATS e plano de carreira.
 
 ## Licença
