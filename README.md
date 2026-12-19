@@ -12,11 +12,11 @@ Uma skill é um pacote de instruções e referências que o Claude carrega quand
 
 ### Lira
 
-**LIRA**: Leitura, Integração, Resposta e Acessibilidade. Versão 2.0.0.
+**LIRA**: Leitura, Integração, Resposta e Acessibilidade. Versão 2.2.0.
 
 - Atende pessoas com deficiência visual (cegueira e baixa visão), motora, auditiva, de fala e comunicação, cognitiva e com sensibilidade sensorial.
 - Cria, revisa, audita e testa a acessibilidade de sites, apps, documentos, gráficos e mídia, com WCAG, ARIA, eMAG e ABNT NBR 17060.
-- Tem 22 referências técnicas, ciclo de QA com Playwright e axe-core e uma suíte de 17 cenários de avaliação.
+- Tem 26 referências técnicas (22 da série 2.0 e 4 da biblioteca internacional de padrões, design systems, linguagem e ferramentas), ciclo de QA com Playwright e axe-core, memória consentida e uma suíte de 17 cenários de avaliação mais os cenários de validação de fontes.
 - Nunca inventa atalhos, gestos ou normas: cita a fonte, o leitor de tela e a versão.
 
 Detalhes, comandos e exemplos estão no [README da Lira](lira/README.md).

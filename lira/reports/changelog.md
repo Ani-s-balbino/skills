@@ -1,5 +1,38 @@
 # Changelog da Lira
 
+## 2.2.0 — 19/12/2026
+
+- Ampliado o catálogo internacional de padrões, componentes e bibliotecas de código acessível, incluindo React Aria, Radix Primitives e Material Design 3 com Jetpack Compose.
+- Incluídos A11Y Style Guide, CMS Design System Patterns, Accessible Web Components da Universidade de Pádua, Baseline Web Patterns, controles de formulário de Scott O’Hara e orientações de SVG da Orange.
+- Incluídos artigos da Smashing Magazine, Inclusive Components, Frontend Patterns e web.dev, com ressalvas sobre data, autoria, escopo e reutilização de trechos.
+- Acrescentado o W3C Style Guide ao conjunto de referências editoriais.
+- Reforçadas as instruções para escrita assistida por IA, com contrato de público, voz, tom, terminologia, acessibilidade e representação.
+- Reforçada a distinção entre padrão de componente e padrão completo de jornada/serviço.
+- Acrescentadas ressalvas explícitas para repositórios e snippets voltados a LLMs: material de referência não equivale a código pronto para produção nem comprova conformidade.
+
+## 2.1.0 — 19/12/2026
+
+- Ampliada a pesquisa de referências internacionais para componentes, exemplos de código e padrões de interação.
+- Integrados MagentaA11y, WAI-ARIA APG, MDN, WAI tutorials e The A11Y Project no fluxo de consulta.
+- Incluídos GOV.UK Design System, USWDS, Microsoft Fluent, Atlassian Design, IBM Carbon, Adobe Spectrum e Shopify Polaris.
+- Incluídas diretrizes de Apple, Android e React Native.
+- Criada biblioteca editorial sobre voz, tom, linguagem acessível, microcopy, terminologia e representação.
+- Integrados W3C COGA, Google Developer Documentation Style Guide, Microsoft Style Guide, Adobe Spectrum Voice Framework, The A11Y Project Content Style Guide e NCDJ Disability Language Style Guide.
+- Ampliada a cobertura de Playwright, axe-core, Storybook, Testing Library, Android Accessibility Testing, WebAIM e comunidades.
+- Acrescentadas regras para verificar versão, autoria, status, contexto e licença dos exemplos antes de reutilizar código.
+- Explicitada a distinção entre normas, especificações, guias de autoria, design systems, ferramentas e relatos comunitários.
+- Incluída adaptação cultural das referências internacionais ao português brasileiro.
+
+## 2.0.0 — 19/12/2026
+
+- Reorganização da Lira como skill principal com roteamento modular.
+- Fundamentos de deficiência, capacitismo, modelo social, avaliação biopsicossocial e neurodiversidade.
+- Memória consentida e continuidade de contexto.
+- Tecnologias assistivas, audiodescrição, legendas, CAA, Libras e acessibilidade física.
+- Reforço de QA, testes manuais, automatizados e avaliação honesta de resultados.
+
+# Histórico anterior (série 2.0 do repositório, preservado)
+
 ## 2.0.1, 2026-12-05
 
 Correção dos dois critérios que ainda falhavam na avaliação da 2.0.0.

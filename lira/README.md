@@ -1,6 +1,6 @@
 # Lira
 
-**LIRA**: Leitura, Integração, Resposta e Acessibilidade.
+**LIRA**: Leitura, Integração, Resposta e Acessibilidade. Versão 2.2.0 (19/12/2026). O histórico está em `reports/changelog.md`.
 
 Skill para o Claude Code (e outras IAs que aceitem instruções de skill) pensada para pessoas com deficiência. O objetivo é dar autonomia para a pessoa usuária, sem que ela precise repetir em toda conversa como quer receber as coisas.
 
@@ -20,6 +20,8 @@ A skill é ativada quando a pessoa pede a Lira, menciona uma necessidade de aces
 | `lira desativar` | Deixa de aplicar as regras até nova ativação. |
 | `lira status` | Informa se a skill está ativa e qual perfil está em uso. |
 | `lira perfil` | Mostra ou ajusta o perfil funcional da pessoa. |
+| `lira esquecer [item]` | Orienta a remoção de um item da memória e dos arquivos sob controle da pessoa. |
+| `lira contexto` | Resume o projeto, as decisões, as pendências e a próxima ação. |
 
 A skill não tem interruptor técnico: ativação e desativação valem dentro da conversa. A Lira pergunta só o que é funcional e só quando faz diferença (por exemplo, qual tecnologia assistiva a pessoa usa). Nunca pede diagnóstico. O perfil só vai para a memória do Claude com autorização.
 
@@ -34,14 +36,14 @@ A skill não tem interruptor técnico: ativação e desativação valem dentro d
 
 ## Estrutura
 
-- `SKILL.md`: princípios, conduta, roteamento e regra de QA.
-- `references/`: 22 arquivos de referência, carregados conforme a tarefa.
+- `SKILL.md`: princípios, conduta, roteamento, memória consentida, regras de QA e de escrita.
+- `references/`: 26 arquivos de referência, carregados conforme a tarefa. O `README.md` da pasta indexa os 4 da biblioteca internacional (padrões e código, design systems, voz e tom, ferramentas e comunidades) e `serie-2.0-mapa-de-referencias.md` indica quando abrir cada um dos 22 da série 2.0.
 - `reports/`: auditoria da versão original, pesquisa, matriz de lacunas, diagnóstico de ferramentas, changelog e resultados da avaliação.
-- `evals/`: 17 cenários com 87 critérios, no formato de pastas do Skill Creator.
+- `evals/`: 17 cenários com 87 critérios, no formato de pastas do Skill Creator, e `skill-validation-cases.md`, com cenários para verificar se a Lira usa as fontes certas e evita declarações falsas de conformidade.
 
 ## Avaliação
 
-Na comparação com a versão original, a 2.0.0 passou em 85 de 87 critérios contra 78. Os limites do experimento estão em `reports/resultados-avaliacao.md`. Nenhuma saída foi testada com leitor de tela real ou com pessoas com deficiência.
+Na comparação com a versão original, a 2.0.0 passou em 85 de 87 critérios contra 78. Os limites do experimento estão em `reports/resultados-avaliacao.md`. Esse resultado é da série 2.0. As versões 2.1.0 e 2.2.0 não foram reavaliadas com os 17 cenários. Nenhuma saída foi testada com leitor de tela real ou com pessoas com deficiência.
 
 ## Instalação
 
@@ -86,7 +88,7 @@ Abra uma nova sessão do Claude Code e digite `lira status`. Se a skill não res
 
 ## Atualização das fontes
 
-A skill cita a data em que os atalhos e as normas foram verificados (2026-12-05). Como softwares e padrões mudam, confira as fontes antes de confiar em um atalho ou em uma norma. A própria skill, quando pedida, faz uma busca web pelo tema atual.
+A skill cita a data em que os atalhos e as normas foram verificados (2026-12-05 para a série 2.0; 2026-12-19 para as referências internacionais da 2.2.0). Como softwares e padrões mudam, confira as fontes antes de confiar em um atalho ou em uma norma. A própria skill, quando pedida, faz uma busca web pelo tema atual.
 
 ## Licença
 
