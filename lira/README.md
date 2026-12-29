@@ -1,5 +1,7 @@
 # Lira: acessibilidade, autonomia e qualidade inclusiva
 
+A Lira Acessibilidade agora tem um [repositório próprio](https://github.com/Ani-s-balbino/lira-acessibilidade). Para uma nova instalação, consulte o [manual atualizado](https://github.com/Ani-s-balbino/lira-acessibilidade/tree/main/lira) ou [baixe os pacotes da versão mais recente](https://github.com/Ani-s-balbino/lira-acessibilidade/releases/latest). Esta coleção preserva a versão 3.0.0 e os endereços anteriores para instalações existentes.
+
 **LIRA** significa **Leitura, Integração, Resposta e Acessibilidade**. Versão 3.0.0 (29/12/2026). O histórico técnico está em [reports/changelog.md](reports/changelog.md).
 
 A Lira pode ser instalada como plugin no Codex e no Claude Code ou como skill independente. Ela apoia pessoas com deficiência, pessoas neurodivergentes e quem planeja, projeta, escreve, desenvolve, testa ou mantém produtos, serviços, conteúdos e ambientes. Também busca dar continuidade ao trabalho sem exigir que a pessoa repita preferências e decisões a cada conversa.

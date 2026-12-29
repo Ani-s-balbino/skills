@@ -1,5 +1,7 @@
 # Skills de Ani-s-balbino
 
+A Lira Acessibilidade agora tem um [repositório próprio](https://github.com/Ani-s-balbino/lira-acessibilidade). Para uma nova instalação, consulte o [manual atualizado](https://github.com/Ani-s-balbino/lira-acessibilidade/tree/main/lira) ou [baixe os pacotes da versão mais recente](https://github.com/Ani-s-balbino/lira-acessibilidade/releases/latest). Esta coleção preserva a versão 3.0.0 e os endereços anteriores para instalações existentes.
+
 Coleção de skills e recursos de apoio para assistentes de IA, com foco em acessibilidade digital, qualidade, autonomia e produtividade responsável.
 
 Uma skill é um pacote de instruções e referências que o assistente consulta quando a tarefa pede. Este repositório reúne instruções especializadas, bibliotecas de referência e materiais de avaliação. Cada skill tem documentação e estrutura próprias.
